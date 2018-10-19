@@ -1,4 +1,4 @@
-SVG from our Data Visualization 239 project, _Let's Talk Feelings about Ted Talks_
+SVG from our static Data Visualization 239 project
 
 ![tedTalks](https://i.imgur.com/wTAjdZG.jpg)
 
